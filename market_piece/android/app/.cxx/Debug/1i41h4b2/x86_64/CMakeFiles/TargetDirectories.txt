@@ -1,0 +1,2 @@
+/home/darck/projet/market_piece/market_piece/android/app/.cxx/Debug/1i41h4b2/x86_64/CMakeFiles/edit_cache.dir
+/home/darck/projet/market_piece/market_piece/android/app/.cxx/Debug/1i41h4b2/x86_64/CMakeFiles/rebuild_cache.dir

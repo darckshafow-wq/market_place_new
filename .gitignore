@@ -1,0 +1,31 @@
+# Root .gitignore for MarketPiece Project
+
+# Flutter specific
+market_piece/.dart_tool/
+market_piece/.flutter-plugins
+market_piece/.flutter-plugins-dependencies
+market_piece/.pub-cache/
+market_piece/.pub/
+market_piece/build/
+market_piece/*.iml
+market_piece/.metadata
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend_market_piece/__pycache__/
+venv/
+.venv/
+env/
+.env/
+
+# IDE specific
+.idea/
+.vscode/
+
+# Git
+.git/
+market_piece/.git/

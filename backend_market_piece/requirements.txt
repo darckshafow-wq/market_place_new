@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+databases
+pydantic
+passlib
+pyjwt
+authlib
+pytest
+coverage
+requests
+httpx
+celery
+redis

@@ -5,24 +5,24 @@ import 'package:google_fonts/google_fonts.dart';
 class AppTheme {
   AppTheme._();
 
-  // ── Couleurs principales ──
-  static const Color primaryColor = Color(0xFF064E3B);    // Dark Green (Premium)
-  static const Color accentColor = Color(0xFF10B981);     // Emerald / Mint
-  static const Color secondaryColor = Color(0xFF34D399);  // Light Emerald
+  // ── Couleurs principales (Thème Tech & Meca) ──
+  static const Color primaryColor = Color(0xFF0F172A);    // Slate Dark (Metallic/Tech)
+  static const Color accentColor = Color(0xFF06B6D4);     // Cyan / Electric Blue
+  static const Color secondaryColor = Color(0xFF3B82F6);  // Tech Blue
   static const Color successColor = Color(0xFF10B981);    // Emerald
   static const Color warningColor = Color(0xFFF59E0B);    // Amber
   static const Color errorColor = Color(0xFFEF4444);      // Rose
-  static const Color surfaceColor = Color(0xFFF0FDF4);    // Light Mint Surface
+  static const Color surfaceColor = Color(0xFFF8FAFC);    // Light Metallic Grey
   static const Color cardColor = Colors.white;
 
   // ── Couleurs Dark Mode ──
-  static const Color darkBg = Color(0xFF022C22);          // Deep Green Dark Mode
-  static const Color darkSurface = Color(0xFF064E3B);
-  static const Color darkCard = Color(0xFF065F46);
+  static const Color darkBg = Color(0xFF020617);          // Very Dark Slate
+  static const Color darkSurface = Color(0xFF0F172A);
+  static const Color darkCard = Color(0xFF1E293B);
 
   // ── Gradients ──
   static const LinearGradient primaryGradient = LinearGradient(
-    colors: [primaryColor, Color(0xFF065F46)],
+    colors: [primaryColor, Color(0xFF1E293B)],
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
   );
@@ -153,7 +153,7 @@ class AppTheme {
         elevation: 0,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(radiusLg),
-          side: const BorderSide(color: Color(0xFFDCFCE7)),
+          side: const BorderSide(color: Color(0xFFE2E8F0)), // Slate border
         ),
         color: cardColor,
       ),

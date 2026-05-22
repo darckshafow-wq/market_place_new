@@ -21,16 +21,15 @@ import 'package:market_piece_new/views/mobile/pages/payment/payment_page.dart';
 import 'package:market_piece_new/views/mobile/pages/cart/cart_page.dart';
 
 // ── Desktop Pages ──
-import 'package:market_piece_new/views/desktop/pages/login_desktop_page.dart';
-import 'package:market_piece_new/views/desktop/pages/home_desktop_page.dart';
-import 'package:market_piece_new/views/desktop/pages/catalog_desktop_page.dart';
-import 'package:market_piece_new/views/desktop/pages/product_detail_desktop_page.dart';
-import 'package:market_piece_new/views/desktop/pages/profile_desktop_page.dart';
-import 'package:market_piece_new/views/desktop/pages/stands_desktop_page.dart';
-import 'package:market_piece_new/views/desktop/pages/admin/admin_dashboard_page.dart';
-import 'package:market_piece_new/views/desktop/pages/superadmin/superadmin_dashboard_page.dart';
+import 'package:market_piece_new/views/desktop/pages/public/login_desktop_page.dart';
+import 'package:market_piece_new/views/desktop/pages/public/home_desktop_page.dart';
+import 'package:market_piece_new/views/desktop/pages/public/catalog_desktop_page.dart';
+import 'package:market_piece_new/views/desktop/pages/public/product_detail_desktop_page.dart';
+import 'package:market_piece_new/views/desktop/pages/public/profile_desktop_page.dart';
+import 'package:market_piece_new/views/desktop/pages/public/stands_desktop_page.dart';
+import 'package:market_piece_new/views/desktop/pages/gestion/marker/admin_dashboard_page.dart';
+import 'package:market_piece_new/views/desktop/pages/gestion/super_admin/superadmin_dashboard_page.dart';
 
-// ── Noms des routes ──
 class AppRoutes {
   AppRoutes._();
 

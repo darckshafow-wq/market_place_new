@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:market_piece_new/core/theme/app_theme.dart';
+import 'package:market_piece_new/views/desktop/pages/public/order_detail_desktop_page.dart';
 
 class OrdersPage extends StatelessWidget {
   const OrdersPage({super.key});
@@ -61,10 +62,17 @@ class _OrderCard extends StatelessWidget {
         : (status == "Annulé" ? const Color(0xFFEF4444) : const Color(0xFF3B82F6));
 
     return GestureDetector(
-      onTap: () => Navigator.push(
-        context,
-        MaterialPageRoute(builder: (context) => OrderDetailPage(orderId: orderId)),
-      ),
+      onTap: () {
+        final isDesktop = MediaQuery.of(context).size.width > 800;
+        Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (context) => isDesktop 
+              ? OrderDetailDesktopPage(orderId: orderId) 
+              : OrderDetailPage(orderId: orderId),
+          ),
+        );
+      },
       child: Container(
         margin: const EdgeInsets.only(bottom: 16),
         padding: const EdgeInsets.all(20),

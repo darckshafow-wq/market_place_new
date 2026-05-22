@@ -56,6 +56,10 @@ class ApiConstants {
   // ── Payments ──
   static const String payments = '/payments';
 
+  // ── Stats ──
+  static const String globalStats = '/stats/global';
+  static const String myRevenue = '/stats/revenue';
+
   // ── Timeouts ──
   static const int connectTimeout = 15000; // ms
   static const int receiveTimeout = 15000; // ms
